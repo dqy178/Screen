@@ -1,0 +1,31 @@
+{
+  "extends": ["stylelint-config-standard", "stylelint-config-standard-scss"],
+  "overrides": [
+    {
+      "files": ["**/*.vue"],
+      "customSyntax": "postcss-html"
+    }
+  ],
+  "rules": {
+    "selector-pseudo-class-no-unknown": [
+      true,
+      { "ignorePseudoClasses": ["deep", "global"] }
+    ],
+    "selector-pseudo-element-no-unknown": [
+      true,
+      { "ignorePseudoElements": ["v-deep", "v-global", "v-slotted"] }
+    ],
+    "no-descending-specificity": null,
+    "scss/dollar-variable-pattern": null,
+    "at-rule-no-unknown": [
+      true,
+      { "ignoreAtRules": ["tailwind", "apply", "screen"] }
+    ],
+    "color-hex-length": null,
+    "declaration-block-no-redundant-longhand-properties": null,
+    "font-family-no-missing-generic-family-keyword": null,
+    "alpha-value-notation": null,
+    "color-function-notation": null
+  },
+  "ignoreFiles": ["dist/**", "node_modules/**", "**/*.js", "**/*.ts", "**/*.json"]
+}
